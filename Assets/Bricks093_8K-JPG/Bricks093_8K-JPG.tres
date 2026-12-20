@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" load_steps=6 format=3 uid="acg_mvzk4bu3"]
+
+[ext_resource type="Texture2D" uid="uid://acg_2tn7w13c" id="Color" path="./Bricks093_8K-JPG_Color.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_j8tlhy9u" id="AmbientOcclusion" path="./Bricks093_8K-JPG_AmbientOcclusion.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_ipe2jdhr" id="Displacement" path="./Bricks093_8K-JPG_Displacement.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_dm5cyek6" id="Roughness" path="./Bricks093_8K-JPG_Roughness.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_tk5au9bp" id="NormalGL" path="./Bricks093_8K-JPG_NormalGL.jpg"]
+[resource]
+albedo_texture = ExtResource("Color")
+ao_enabled = true
+ao_texture = ExtResource("AmbientOcclusion")
+ao_texture_channel = 4
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_texture = ExtResource("NormalGL")
+normal_enabled = true
+heightmap_texture = ExtResource("Displacement")
+heightmap_scale = 1.0
+heightmap_enabled = true
